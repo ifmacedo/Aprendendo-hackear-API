@@ -1,6 +1,6 @@
-# 🛡️ Pentest em APIs com Agentes Autônomos (DeepSeek + Raptor): Da Automação à Supervisão Humana
+# 🛡️ Pentest em APIs com Agentes Autônomos: Da Automação à Supervisão Humana
 
-[![Download E-book](https://shields.io)](https://github.com[SEU-USUARIO]/[NOME-DO-REPO]/releases)
+[![Download E-book](https://shields.io)](https://github.com/ifmacedo/Aprendendo-hackear-API/releases)
 [![Licença](https://shields.io)](LICENSE)
 [![Alinhamento](https://shields.io)]()
 
@@ -16,7 +16,7 @@ Mais do que apresentar ferramentas automatizadas, esta obra demonstra na prátic
 
 ### 📊 Resumo dos Resultados do Laboratório
 * **Total de falhas identificadas e validadas:** 48 vulnerabilidades (Críticas, Altas, Médias e Baixas)
-* **Stack do Agente Autônomo:** Framework Raptor + LLM DeepSeek
+* **Stack do Agente Autônomo:** Framework Raptor + LLM DeepSeek-Flash
 * **Abordagem:** Híbrida (*Human-in-the-Loop* — automação guiada + validação manual)
 
 ---
@@ -42,6 +42,7 @@ Este repositório centraliza o e-book oficial e os arquivos base utilizados dura
 ├── 📁 base/                  # Arquivos que foram base para as explorações das falhas
 ├── 📁 payloads-e-scripts/    # Exemplos de requisições, scripts auxiliares e wordlists usadas na validação
 ├── 📁 prompts-raptor/        # Direcionamentos e prompts utilizados na interação com o agente
+├── 📁 releases/              # Última versão para download do livro
 ├── 📄 README.md              # Documentação principal do projeto
 └── 📄 LICENSE                # Termos de uso e distribuição gratuita
 ```
@@ -52,7 +53,7 @@ Este repositório centraliza o e-book oficial e os arquivos base utilizados dura
 
 ## 📥 Como Baixar o E-book
 
-1. Acesse a seção **[Releases](https://github.com[SEU-USUARIO]/[NOME-DO-REPO]/releases)** aqui no GitHub (ou clique no botão verde no topo desta página).
+1. Acesse a seção **[Releases](https://github.com/ifmacedo/Aprendendo-hackear-API/releases)** aqui no GitHub (ou clique no botão verde no topo desta página).
 2. Na versão mais recente (`v1.0`), faça o download do arquivo **`Pentest-API-DeepSeek-Raptor.pdf`**.
 3. Caso prefira, você também pode acessar a página oficial de lançamento gratuito no **[Leanpub / Gumroad — inserir link quando publicar]**.
 
@@ -66,12 +67,12 @@ Todo o conteúdo disponibilizado neste e-book e neste repositório possui finali
 
 ## 👨‍💻 Sobre o Autor
 
-**[Seu Nome Completo]**  
-Profissional de Segurança da Informação | CompTIA PenTest+  
+**Iran Ferreira de Macedo**  
+Profissional de Segurança da Informação Ofensiva | CompTIA PenTest+  
 
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com[SEU-PERFIL])
-* **GitHub:** [https://github.com](https://github.com[SEU-USUARIO])
-* **Data de Publicação:** [Mês/Ano — ex: Dezembro de 2026]
+* **LinkedIn:** [https://linkedin.com](https://linkedin.com/imacedo-offsec/)
+* **GitHub:** [https://github.com](https://github.com/ifmacedo)
+* **Data de Publicação:** 01/2027
 
 ---
 
