@@ -1,7 +1,9 @@
 # 🛡️ Pentest em APIs com Agentes Autônomos: Da Automação à Supervisão Humana
 
 [![Download E-book](https://shields.io)](https://github.com/ifmacedo/Aprendendo-hackear-API/releases)
+
 [![Licença](https://shields.io)](LICENSE)
+
 [![Alinhamento](https://shields.io)]()
 
 > **Guia técnico prático e estudo de caso real sobre o uso de Inteligência Artificial ofensiva em testes de intrusão de APIs, análise de custos de execução, validação manual e exploração detalhada de 48 vulnerabilidades.**
